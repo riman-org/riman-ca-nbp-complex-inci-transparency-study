@@ -855,5 +855,9 @@
       ],
       "conclusion": "L'étude RIMAN RESEARCH confirme que la formulation du Complexe NBP démontre une adaptabilité supérieure aux microclimats hivernaux sévères du Canada, comme en témoigne une note Top-2-Box de 73,5 % pour l'adéquation de la texture. Bien que l'efficacité technique en matière de rétention d'humidité et d'élasticité soit validée par une forte confiance dans les divulgations de brevets (moyenne 3,83), le succès commercial est entravé par des écarts de valeur perçus liés à la conformité CNF de Santé Canada et à une disponibilité limitée sur le marché. Le NPS négatif (-16,5) signale un besoin urgent de réalignement stratégique axé sur une communication transparente et en langage simple des mécanismes du mélange propriétaire de 4 extraits. La priorisation des certifications tierces et des structures de soutien B2B solides, notamment les fonds de co-marketing, sera critique pour combler le fossé entre l'excellence clinique et l'adoption grand public dans le paysage dermocosmétique canadien compétitif."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
